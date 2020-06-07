@@ -18,7 +18,8 @@ Calendar Project
 
 # 문서 링크
 
-[Test] (https://github.com/kim-yeonji/Calender)
+[Test1] (https://github.com/kim-yeonji/Calender)
+[Test2] (https://github.com/kimdopal/Calender3)
  
 
 
