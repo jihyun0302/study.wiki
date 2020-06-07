@@ -16,7 +16,9 @@ Calendar Project
 
 ![KakaoTalk_20200607_213840568](https://user-images.githubusercontent.com/63549985/83969293-2abcba00-a90a-11ea-91fc-e4571d3e4f2e.png)
 
+# 문서 링크
 
-* 일정 모두 삭제 가능
+[Test] (https://github.com/kim-yeonji/Calender)
+ 
 
 
